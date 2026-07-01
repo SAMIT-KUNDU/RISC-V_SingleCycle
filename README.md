@@ -304,7 +304,7 @@ OR
 ```
 
 ### Datapath Activity
-
+```
 PC
 │
 ▼
@@ -332,9 +332,10 @@ MUX (MemtoReg = 0)
 Register File
 (rd)
 
+```
 
 ### Active Control Signals
-
+```
 RegWrite = 1
 ALUSrc   = 0
 MemRead  = 0
