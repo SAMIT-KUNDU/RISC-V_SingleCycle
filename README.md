@@ -296,7 +296,7 @@ Integrates all processor submodules into a complete single-cycle architecture.
 ## 1. R-Type Instructions
 
 ### Supported Instructions
-
+```
 ADD
 SUB
 AND
