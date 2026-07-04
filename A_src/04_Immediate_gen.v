@@ -10,6 +10,9 @@ module ImmGen(opcode, instruction, ImmExt);
         case(opcode)
             // Load / I-type (20 + 12 = 32 bits)
             7'b0000011 : ImmExt <= {{20{instruction[31]}}, instruction[31:20]};
+
+            // I-type arithmetic
+            7'b0010011 : ImmExt <= {{20{instruction[31]}}, instruction[31:20]};
             
             // Store / S-type (20 + 7 + 5 = 32 bits)
             7'b0100011 : ImmExt <= {{20{instruction[31]}}, instruction[31:25], instruction[11:7]};

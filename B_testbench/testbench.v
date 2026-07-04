@@ -5,7 +5,7 @@ top uut(.clk(clk),.reset(reset));
 initial begin
     clk=0;
     reset=1;
-    #5;
+    #12;
     reset=0;
     #400;
 end
